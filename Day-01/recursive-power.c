@@ -10,7 +10,7 @@ int power(int base, int exponent){
 
 int main(void){
     int base, exponent;
-
+    
     printf("Enter Base : ");
     scanf("%d", &base);
 

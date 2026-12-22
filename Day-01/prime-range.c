@@ -24,6 +24,7 @@ void printPrime(int starting, int ending){
 
     if (ending < starting){
         printf("Not Valid input!");
+        return;
     }
     
     while(starting <= ending){
