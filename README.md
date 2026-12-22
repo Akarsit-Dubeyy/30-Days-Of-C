@@ -1,26 +1,27 @@
 # 30 Days of C Programming
 
-My journey of learning C programming through daily coding practice.
+A personal coding challenge to strengthen my C programming fundamentals, improve logical thinking, and become better at problem-solving through 30 days of consistent practice.
 
-## Goals
-- Improve problem-solving skills.
-- Practice C programming every day.
-- Learn new concepts.
-- Build consistency.
+## 📊 Challenge Progress
 
-## Progress
+**Day 02 / 30** — Completed
 
-| Day | Status |
-|---|---|
-| Day 01 | 🔄 In Progress |
-| Day 02 | ⏳ Upcoming |
-| Day 03 | ⏳ Upcoming |
+`██████░░░░░░░░░░░░░░░░░░░░░░░░` **20%**
 
-## Tech Stack
-- C Programming
-- GCC
-- Git & GitHub
+## 🛠️ Tech Stack
+
+- **Language:** C
+- **Compiler:** GCC
+- **IDE:** Visual Studio Code
+- **Version Control:** Git & GitHub
+
+## 🎯 My Approach
+
+- Solve each challenge independently before seeking help.
+- Focus on understanding the logic, not memorizing code.
+- Practice functions and recursion alongside programming fundamentals.
+- Review mistakes and improve with every challenge.
 
 ---
 
-*Learning something new every day.*
+*30 days. Consistent practice. Better problem-solving.*
