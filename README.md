@@ -1,27 +1,31 @@
 # 30 Days of C Programming
 
-A personal coding challenge to strengthen my C programming fundamentals, improve logical thinking, and become better at problem-solving through 30 days of consistent practice.
+Documenting a 30-day journey to build strong C fundamentals through consistent daily practice, independent problem-solving, and clean code.
 
-## 📊 Challenge Progress
+**Progress:** Day 02 / 30 completed (~6.7%)  
+`██░░░░░░░░░░░░░░░░░░░░░░░░░░░░` 6.7%
 
-**Day 02 / 30** — Completed
+## Approach
+- Solve each problem independently before checking references
+- Focus on understanding the underlying logic, not just getting the output
+- Track daily progress with clean folders and clear commits
 
-`██████░░░░░░░░░░░░░░░░░░░░░░░░` **20%**
-
-## 🛠️ Tech Stack
-
+## Tech Stack
 - **Language:** C
 - **Compiler:** GCC
-- **IDE:** Visual Studio Code
+- **Editor:** VS Code
 - **Version Control:** Git & GitHub
 
-## 🎯 My Approach
+## Progress Log
 
-- Solve each challenge independently before seeking help.
-- Focus on understanding the logic, not memorizing code.
-- Practice functions and recursion alongside programming fundamentals.
-- Review mistakes and improve with every challenge.
+| Day | Folder | Focus | Status |
+| :--- | :--- | :--- | :--- |
+| Day 01 | [`Day-01`](./Day-01) | C fundamentals | Completed |
+| Day 02 | [`Day-02`](./Day-02) | C fundamentals | Completed |
 
----
+## How to Run
+Compile and execute any program locally with GCC:
 
-*30 days. Consistent practice. Better problem-solving.*
+```bash
+gcc filename.c -o output
+./output
