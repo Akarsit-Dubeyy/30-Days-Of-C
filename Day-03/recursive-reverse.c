@@ -1,7 +1,5 @@
 #include <stdio.h>
 
-#include <stdio.h>
-
 int reverse(int number, int reversed){
 
     if(number == 0){
