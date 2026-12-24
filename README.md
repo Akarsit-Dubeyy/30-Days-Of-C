@@ -2,8 +2,8 @@
 
 Documenting a 30-day journey to build strong C fundamentals through consistent daily practice, independent problem-solving, and clean code.
 
-**Progress:** Day 02 / 30 completed (~6.7%)  
-`██░░░░░░░░░░░░░░░░░░░░░░░░░░░░` 6.7%
+**Progress:** Day 04 / 30 completed (~13.3%)  
+`████░░░░░░░░░░░░░░░░░░░░░░░░` 13.3%
 
 ## Approach
 - Solve each problem independently before checking references
@@ -20,8 +20,10 @@ Documenting a 30-day journey to build strong C fundamentals through consistent d
 
 | Day | Folder | Focus | Status |
 | :--- | :--- | :--- | :--- |
-| Day 01 | [`Day-01`](./Day-01) | C fundamentals | Completed |
-| Day 02 | [`Day-02`](./Day-02) | C fundamentals | Completed |
+| Day 01 | [`Day-01`](./Day-01) | Loops, functions & recursion | Completed |
+| Day 02 | [`Day-02`](./Day-02) | Number operations & recursion | Completed |
+| Day 03 | [`Day-03`](./Day-03) | Number properties & recursion | Completed |
+| Day 04 | [`Day-04`](./Day-04) | Number properties & recursive algorithms | Completed |
 
 ## How to Run
 Compile and execute any program locally with GCC:
@@ -29,3 +31,4 @@ Compile and execute any program locally with GCC:
 ```bash
 gcc filename.c -o output
 ./output
+```
