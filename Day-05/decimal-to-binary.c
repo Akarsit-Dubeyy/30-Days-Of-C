@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int decimalToBinary(int number){ // 10
+int decimalToBinary(int number){
     int binary = 0, place=1, digit;
 
     while(number!=0){
@@ -20,7 +20,7 @@ int main(void){
     printf("Enter Number : ");
     scanf("%d", &number);
 
-    printf("%d", decimalToBinary(number));
+    printf("Decimal To Binary Conversion : %d", decimalToBinary(number));
 
     return 0;
 }
