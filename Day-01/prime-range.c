@@ -1,6 +1,7 @@
 #include <stdio.h>
 
 int isPrime(int number){
+
     int i;
 
     if(number == 2){
@@ -23,7 +24,7 @@ int isPrime(int number){
 void printPrime(int starting, int ending){
 
     if (ending < starting){
-        printf("Not Valid input!");
+        printf("Not Valid input! \n");
         return;
     }
     

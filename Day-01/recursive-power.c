@@ -1,6 +1,7 @@
 #include <stdio.h>
 
 int power(int base, int exponent){
+
     if(exponent == 0){
         return 1;
     }
@@ -17,7 +18,7 @@ int main(void){
     printf("Enter Exponent : ");
     scanf("%d", &exponent);
 
-    printf("Power : %d", power(base, exponent));
+    printf("Power : %d \n", power(base, exponent));
 
     return 0;
 }
