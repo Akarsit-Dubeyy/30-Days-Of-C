@@ -2,8 +2,8 @@
 
 Documenting a 30-day journey to build strong C fundamentals through consistent daily practice, independent problem-solving, and clean code.
 
-**Progress:** Day 05 / 30 completed (~16.7%)  
-`█████░░░░░░░░░░░░░░░░░░░░░░░` 16.7%
+**Progress:** Day 06 / 30 completed (~20%)  
+`██████░░░░░░░░░░░░░░░░░░░░░░` 20%
 
 ## Approach
 - Solve each problem independently before checking references
@@ -25,6 +25,7 @@ Documenting a 30-day journey to build strong C fundamentals through consistent d
 | Day 03 | [`Day-03`](./Day-03) | Number properties & recursion | Completed |
 | Day 04 | [`Day-04`](./Day-04) | Number properties & recursive algorithms | Completed |
 | Day 05 | [`Day-05`](./Day-05) | Number conversions & Armstrong numbers | Completed |
+| Day 06 | [`Day-06`](./Day-06) | Number properties & digit manipulation | Completed |
 
 ## How to Run
 Compile and execute any program locally with GCC:
