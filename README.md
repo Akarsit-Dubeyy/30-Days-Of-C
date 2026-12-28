@@ -4,9 +4,9 @@ A 30-day coding challenge focused on strengthening my C programming fundamentals
 
 ## Challenge Progress
 
-**Day 07 / 30 Completed** — 23.3%
+**Day 08 / 30 Completed** — 26.7%
 
-`███████░░░░░░░░░░░░░░░░░`
+`████████░░░░░░░░░░░░░░░░`
 
 ## Tech Stack
 
@@ -34,6 +34,7 @@ A 30-day coding challenge focused on strengthening my C programming fundamentals
 | Day 05 | Number System Conversion & Armstrong Numbers | Completed |
 | Day 06 | Number Properties & Digit Manipulation | Completed |
 | Day 07 | Abundant, Harshad & Automorphic Numbers | Completed |
+| Day 08 | Prime Factorization & Twin Primes | Completed |
 
 ---
 
