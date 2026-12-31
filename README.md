@@ -4,9 +4,9 @@ A 30-day coding challenge focused on strengthening my C programming fundamentals
 
 ## Challenge Progress
 
-**Day 10 / 30 Completed** — 33.3%
+**Day 11 / 30 Completed** — 33.3%
 
-`██████████░░░░░░░░░░░░░░░░░░`
+`███████████░░░░░░░░░░░░░░░░░`
 
 ## Tech Stack
 
@@ -37,6 +37,7 @@ A 30-day coding challenge focused on strengthening my C programming fundamentals
 | Day 08 | Prime Factorization & Twin Primes | Completed |
 | Day 09 | Number Classification & Friendly Pairs | Completed |
 | Day 10 | Prime Digit Sum & Number Comparison | Completed |
+| Day 11 | Digit Frequency & Digit Properties | Completed |
 
 ---
 
