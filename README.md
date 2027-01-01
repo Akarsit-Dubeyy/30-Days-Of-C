@@ -4,9 +4,9 @@ A 30-day coding challenge focused on strengthening my C programming fundamentals
 
 ## Challenge Progress
 
-**Day 11 / 30 Completed** — 33.3%
+**Day 12 / 30 Completed** — 40%
 
-`███████████░░░░░░░░░░░░░░░░░`
+`████████████░░░░░░░░░░░░░░░░`
 
 ## Tech Stack
 
@@ -38,6 +38,7 @@ A 30-day coding challenge focused on strengthening my C programming fundamentals
 | Day 09 | Number Classification & Friendly Pairs | Completed |
 | Day 10 | Prime Digit Sum & Number Comparison | Completed |
 | Day 11 | Digit Frequency & Digit Properties | Completed |
+| Day 12 | Positional Digit Operations & Second Largest Digit | Completed |
 
 ---
 
